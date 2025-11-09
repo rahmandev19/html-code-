@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tam HTML</title>
+</head>
+<body>
+    <!-- heading tags context -->
+     <!-- heading 1 start -->
+     <h1>HTML headings are titles or subtitles that you want to display on a webpage.</h1>
+     <!-- heading 1 end  -->
+     <h2>heading two </h2>
+     <h3>heading three</h3>
+     <h4>heading four</h4>
+     <h5>heading five</h5>
+     <h6>heading six</h6><hr>
+      <!-- The <pre> tag defines preformatted text. -->
+      <pre>HTML is the standard markup language for creating Web pages.
+        HTML stands for Hyper Text Markup Language|
+        HTML is the standard markup language for creating Web pages|
+        HTML describes the structure of a Web page|
+        HTML consists of a series of elements|
+        HTML elements tell the browser how to display the content|
+        HTML elements label pieces of content such as "this is a heading", "this is a paragraph", "this is a link", etc.</pre>
+        <!-- A paragraph always starts on a new line, and is usually a block of text. -->
+       <p>An HTML Editor is a software application designed to help users create and modify HTML code. It often includes features like syntax highlighting, tag completion, and error detection, which facilitate the coding process. <b>Visual Studio Code</b>
+        <!-- The <b> tag specifies bold text without any extra importance.  -->
+       It is one of the most popular code editors of today's generation. Many companies and software developers prefer this online HTML code editor.</p>
+       <!-- p tag as example in browser is end here  -->
+       <h2>HTML Elements</h2>
+       <p>An HTML element is defined by a start tag, some content, and an end tag| The HTML element is everything from the start tag to the end tag</p>
+       <!-- HTML Attributes -->
+        <a href="https://www.w3schools.com/html/html_attributes.asp">The A tag defines a hyperlink. The href attribute specifies the URL of the page the link goes to</a> <br>
+        <!-- here target blank use for open the link to a new tab  -->
+        <a href="https://code.visualstudio.com/" target="_blank">Download the VS code</a><br>
+        <!-- HTML Formatting Elements -->
+         <p>HTML contains several elements for defining text with a special meaning. <strong>Formatting elements were designed to display special types of text</strong>
+        <i>The I tag is often used to indicate a technical term, a phrase from another language, a thought, a ship name, etc.</i>
+        A screen reader will pronounce the words in <em> with an emphasis, using verbal stress.</em>
+        <small>This is some <mark>smaller</mark> text.</small> 
+        My favorite color is <del>blue</del> red | My favorite color is <del>blue</del> <ins>red</ins> | This is <sub>subscripted</sub> text | This is <sup>superscripted</sup> text | 
+        <q style="color: Violet;">HTML Quotation and Citation Elements</q>
+        </p><hr>
+        <!-- HTML Colors -->
+         <h4 style="color:Tomato;">Hello World</h4>
+         <p style="color:DodgerBlue;">BRR SOLUTION</p>
+         <p style="color:Gray;">BRR FASHION BOX</p>
+         <h3 style="background-color:MediumSeaGreen;">Hello World</h3>
+          <p style="background-color:slateblue;">BRR SOLUTION</p>
+          <!-- Button as a Link -->
+        <button onclick="document.location='default.asp'" >HTML Tutorial</button> <br><hr>
+      <!-- html image tag  -->
+       <!-- src - Specifies the path to the image -->
+        <!-- alt - Specifies an alternate text for the image -->
+         <img src="images/hm.jpeg" alt="html photo">
+        <!-- HTML Lists -->
+         <hr>
+         <P>HTML lists allow web developers to group a set of related items in lists.</P>
+          <ul>
+            <li>BRR SOLUTION</li>
+            <li>BRR FASHION BOX</li>
+          </ul> 
+          <ol>
+            <li>BRR SOLUTION</li>
+            <li>BRR FASHION BOX</li>
+          </ol>
+            <!-- HTML Description Lists -->
+             <p>A description list is a list of terms, with a description of each term</p>
+             <dl>
+                <dt style="color: rgb(170, 15, 15);">BRR SOLUTION</dt>
+                <dd>it indicates all the IT related works</dd>
+                <dt style="color: blue;">BRR FASHION BOX</dt>
+                <dd>it's a clothing business page</dd>
+             </dl>
+            <!-- The <dl> tag defines the description list, the <dt> tag defines the term (name), and the <dd> tag describes each term -->
+                <h3>Block-level Elements</h3>
+                <p>A block-level element always starts on a new line, and the browsers automatically add some space (a margin) before and after the element.</p>
+                <img src="images/Screenshot_6.png" alt="bclock elements">
+                <hr>
+                <h3>Inline Elements</h3>
+                <p>An inline element does not start on a new line.An inline element only takes up as much width as necessary.</p>
+                <img src="images/Screenshot_1.png" alt="inline elements">
+         <!-- html input types  --> <hr>
+          <form action="post">
+            <input type="text" name="username" placeholder="enter your unsername" >
+            <label for="pass">password</label>
+            <input type="password" id="pass" name="pass" maxlength="12">
+          </form>
+          
+          <div>
+             <input type="radio" id="male" name="gender" value="male">
+             <label for="male">MALE</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">female</label><br>
+            <input type="radio" id="javascript" name="gender" value="others">
+             <label for="others">others</label>
+          </div> 
+           
+          <select name="city">
+            <option value="dhaka">dhaka</option>
+            <option value="barishal">barishal</option>
+            <option value="chittagong">chittagong</option>
+            <option value="new work">los angels</option>
+            <option value="franch">paris</option>
+          </select>
+          <input type="range">
+          <!-- its end here  -->
+
+           <!-- audio tag  -->
+     <audio controls autoplay muted src="images/good for the ghost - Alge.mp3">
+     </audio>
+      <!-- video tag  -->
+       <video controls muted loop width="200px" src="images/vd.mp4">
+        this is me having me time.
+       </video><hr><br>
+     <!-- html form & input -->
+      <form action="action_page.php" method="post">
+        <div>
+            <label for="fname">First Name:</label>
+            <input type="text" name="fname" id="fname">
+        </div><br>
+           <div>
+            <label for="pin">PIN:</label><br>
+           <input type="text" id="pin" name="pin" size="4">
+            <br>
+           <label for="pass">Password:</label>
+           <input type="password" name="pass" id="pass" maxlength="8">
+        </div><br>
+        <div>
+            <input type="submit" value="Submit">
+        </div> <br>
+        <div>
+            <label for="email">Email address:</label>
+            <input type="email" name="email" id="email" placeholder="@gmail">
+        </div><br>
+         <div>
+            <label for="file">File:</label>
+            <input type="file" id="file" accept="images/jepg, images/png">
+        </div><br>
+        <div>
+            <label for="bday">Birthdate:</label>
+            <input type="date" name="bday" id="bday">
+        </div><br>
+        <div>
+            <label for="title">Title:</label>
+
+            <label for="Mr">Mr</label>
+            <input type="radio" name="title" value="Mr">
+
+            <label for="Mrs">Mrs</label>
+            <input type="radio" name="title" value="Mrs">
+
+            <label for="PHD">PHD</label>
+            <input type="radio" name="title" value="PHD">
+        </div><br>
+        <div>
+            <label for="payment">payment</label>
+            <select name="payment" id="payment">
+                <option value="visa">visa</option>
+                <option value="mastercard">mastercard</option>
+                <option value="gifted">gifted</option>
+            </select>
+        </div><br>
+        <div>
+            <label for="subscribe">subscribe:</label>
+            <input type="checkbox" name="subscribe" id="subscribe">
+        </div><br>
+      </form>
+      <!-- end here html  -->
+</body>
+</html>
